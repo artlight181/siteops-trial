@@ -1,0 +1,1 @@
+function e(t){let n={...t};n.items&&=e(n.items);let r=n.properties;if(r){let t=new Set([...(n[`x-order`]??[]).filter(e=>e in r),...Object.keys(r)]);n.properties=Object.fromEntries([...t].map(t=>[t,e(r[t])]))}return n}export{e as t};
