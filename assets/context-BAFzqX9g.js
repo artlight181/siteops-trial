@@ -1,0 +1,1 @@
+import{p as e}from"./react-vendor-DvMl3Ba_.js";function t(){return e()}export{t};
