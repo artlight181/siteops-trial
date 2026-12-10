@@ -1,0 +1,1 @@
+function e(e,t,n){if(t<0||t>=e.length)return[...e];let r=Math.min(Math.max(n,0),e.length-1),i=[...e],[a]=i.splice(t,1);return i.splice(r,0,a),i}function t(e,t,n){let r=t;for(let i=0;i<e.length;i++){if(i<t&&n<e[i])return i;i>t&&n>e[i]&&(r=i)}return r}export{e as n,t};
