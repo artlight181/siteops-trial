@@ -1,0 +1,1 @@
+var e=8e3;function t(t,n=e){return new Promise((e,r)=>{let i=setTimeout(()=>r(Error(`timeout`)),n);t.then(t=>{clearTimeout(i),e(t)},e=>{clearTimeout(i),r(e instanceof Error?e:Error(String(e)))})})}export{t as n,e as t};
